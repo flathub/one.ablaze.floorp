@@ -58,8 +58,11 @@
   </screenshots>
   <content_rating type="oars-1.1"/>
   <releases>
+    <release version="12.21.3" date="2026-11-29">
+      <url>https://blog.floorp.app/en/release/12.21.3/</url>
+    </release>
     <release version="12.21.2" date="2026-11-13">
-      <url>https://blog.floorp.app/en/release/12.21.1/</url>
+      <url>https://blog.floorp.app/en/release/12.21.2/</url>
     </release>
     <release version="12.21.1" date="2026-11-05">
       <url>https://blog.floorp.app/en/release/12.21.1/</url>
