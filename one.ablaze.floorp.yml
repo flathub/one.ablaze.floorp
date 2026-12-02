@@ -77,8 +77,8 @@ modules:
       - type: file
         only-arches:
           - x86_64
-        url: https://github.com/Floorp-Projects/Floorp/releases/download/v12.21.3/floorp-linux-x86_64.tar.xz
-        sha256: 08b0ac1f558dd40e9941ab7a8b6fd5136d8cc27f44e642f78876b10c52644073
+        url: https://github.com/Floorp-Projects/Floorp/releases/download/v12.21.4/floorp-linux-x86_64.tar.xz
+        sha256: e25db109d5cb43b848b6302fb1978c043288da94e02cea286fd34a92fedd74fb
         x-checker-data:
           is-main-source: true
           type: json
@@ -89,8 +89,8 @@ modules:
       - type: file
         only-arches:
           - aarch64
-        url: https://github.com/Floorp-Projects/Floorp/releases/download/v12.21.3/floorp-linux-aarch64.tar.xz
-        sha256: 18954dd2f5a76ededde42666e7dbe689e6fb09d6530fe9df4e58fb9dc879f8a6
+        url: https://github.com/Floorp-Projects/Floorp/releases/download/v12.21.4/floorp-linux-aarch64.tar.xz
+        sha256: 43c356e7ee9c5d68d855a246e6c1a36e010e38c84895359e64c1cac3eaa13d30
         x-checker-data:
           type: json
           url: https://api.github.com/repos/Floorp-Projects/Floorp/releases/latest
