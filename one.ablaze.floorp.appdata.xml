@@ -59,8 +59,7 @@
   <content_rating type="oars-1.1"/>
   <releases>
     <release version="12.21.5" date="2026-12-09">
-      <url type="details">https://github.com/Floorp-Projects/Floorp/releases/tag/v12.21.5</url>
-      <description></description>
+      <url>https://blog.floorp.app/en/release/12.21.5/</url>
     </release>
     <release version="12.21.4" date="2026-12-02">
       <url>https://blog.floorp.app/en/release/12.21.4/</url>
